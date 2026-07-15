@@ -21,3 +21,18 @@ jobs:
 
       - name: Run tests
         run: pytest -v
+
+  test-cpp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile and run every C++ solution
+        run: |
+          set -e
+          for src in cpp/*.cpp; do
+            bin="${src%.cpp}"
+            echo "== $src"
+            g++ -std=c++20 -Wall -Wextra -Werror -O2 -o "$bin" "$src"
+            "./$bin"
+          done

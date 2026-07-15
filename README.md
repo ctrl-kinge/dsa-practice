@@ -3,19 +3,28 @@
 [![CI](https://github.com/ctrl-kinge/dsa-practice/actions/workflows/ci.yml/badge.svg)](https://github.com/ctrl-kinge/dsa-practice/actions/workflows/ci.yml)
 
 Data structures & algorithms practice — every solution has a written
-approach, complexity analysis, and a pytest suite. Weekend slot of a
-daily-practice system.
+approach, complexity analysis, and tests. Weekend slot of a
+daily-practice system. Polyglot: problems are solved in Python first,
+then ported to C++ as language practice.
 
 ## Problems
 
-| # | Problem | Topic | Approach | Time |
-|---|---------|-------|----------|------|
-| 001 | [Two Sum](solutions/p001_two_sum.py) | Arrays & Hashing | value→index hash map, single pass | O(n) |
-| 002 | [Valid Anagram](solutions/p002_valid_anagram.py) | Arrays & Hashing | character frequency counting | O(n) |
+| # | Problem | Topic | Approach | Time | Languages |
+|---|---------|-------|----------|------|-----------|
+| 001 | [Two Sum](solutions/p001_two_sum.py) | Arrays & Hashing | value→index hash map, single pass | O(n) | [Python](solutions/p001_two_sum.py) · [C++](cpp/p001_two_sum.cpp) |
+| 002 | [Valid Anagram](solutions/p002_valid_anagram.py) | Arrays & Hashing | character frequency counting | O(n) | [Python](solutions/p002_valid_anagram.py) |
 
 ## Running
+
+Python:
 
 ```powershell
 pip install -r requirements.txt
 pytest -v
+```
+
+C++ (each file is self-contained with assert-based tests in `main`):
+
+```bash
+g++ -std=c++20 -Wall -Wextra -Werror -O2 -o p001 cpp/p001_two_sum.cpp && ./p001
 ```
