@@ -12,7 +12,8 @@ then ported to C++ as language practice.
 | # | Problem | Topic | Approach | Time | Languages |
 |---|---------|-------|----------|------|-----------|
 | 001 | [Two Sum](solutions/p001_two_sum.py) | Arrays & Hashing | value→index hash map, single pass | O(n) | [Python](solutions/p001_two_sum.py) · [C++](cpp/p001_two_sum.cpp) |
-| 002 | [Valid Anagram](solutions/p002_valid_anagram.py) | Arrays & Hashing | character frequency counting | O(n) | [Python](solutions/p002_valid_anagram.py) |
+| 002 | [Valid Anagram](solutions/p002_valid_anagram.py) | Arrays & Hashing | character frequency counting | O(n) | [Python](solutions/p002_valid_anagram.py) · [C++](cpp/p002_valid_anagram.cpp) |
+| 003 | [Contains Duplicate](solutions/p003_contains_duplicate.py) | Arrays & Hashing | seen-set with early exit | O(n) | [Python](solutions/p003_contains_duplicate.py) |
 
 ## Running
 
